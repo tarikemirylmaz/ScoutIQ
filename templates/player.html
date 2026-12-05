@@ -1,0 +1,24 @@
+{% extends "base.html" %}
+{% block content %}
+{% include "partials/player/_header.html" %}
+
+{% include "partials/player/_admin_box.html" %}
+
+<div class="row">
+  <div class="col-lg-7">
+    {% include "partials/player/_value_history.html" %}
+  </div>
+  <div class="col-lg-5">
+    {% include "partials/player/_career.html" %}
+  </div>
+</div>
+
+<div class="row">
+  <div class="col-md-6">
+    {% include "partials/player/_reports.html" %}
+  </div>
+  <div class="col-md-6">
+    {% include "partials/player/_notes.html" %}
+  </div>
+</div>
+{% endblock %}

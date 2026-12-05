@@ -1,0 +1,13 @@
+{% extends "base.html" %}
+{% block content %}
+<h4>Admin Panel</h4>
+<p class="text-muted">{{ stats.players }} players · {{ stats.users }} users · {{ stats.reports }} reports</p>
+
+{% include "partials/admin/_player_search.html" %}
+
+{% include "partials/admin/_player_add.html" %}
+
+{% include "partials/admin/_users.html" %}
+
+{% include "partials/admin/_audit_log.html" %}
+{% endblock %}
